@@ -29,8 +29,10 @@ privately.
 ## Sending feedback from the app
 
 In the desktop app, **Help → Report a Bug…** and **Help → Send Feedback…** (also in
-the command palette and About dialog) open a prefilled issue here. Review and edit
-the text before posting. A GitHub account is needed to post.
+the command palette and About dialog) open a prefilled issue here. You can include
+your app version/platform and a generic list of recent steps; workspace names,
+object names, ids, paths and search text are never recorded. Review and edit the
+text before posting. A GitHub account is needed to post.
 
 ## Links
 
